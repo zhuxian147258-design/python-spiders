@@ -7,8 +7,10 @@
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── dongchedi_spider/
+├── README.md
 ├── 豆瓣爬图片/
 ```
 
